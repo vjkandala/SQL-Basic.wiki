@@ -17,4 +17,11 @@ FROM users
 GROUP BY username, email
 HAVING COUNT(*) > 1
 
-https://www.javatpoint.com/sql-nth-highest-salary
+https://www.javatpoint.com/sql-nth-highest-salary --- rowNum < 3
+
+https://www.w3schools.com/sql/sql_join_inner.asp - Joins 
+
+Inner Join - Only Matching Elements will be displayed 
+Left Outer Join - List all the left side table and matching rows on the right table 
+Right Outer Join - List all the right side table and matching rows on the left table
+Full Join - List all rows from right and left even though there is match or not 
