@@ -3,6 +3,10 @@ SQL Select Basics :
 
 http://www.sqlcourse2.com/
 
+Difference between IN and LIKE
+https://beginner-sql-tutorial.com/sql-like-in-operators.htm
+
+
 https://stackoverflow.com/questions/3114393/fetching-top-5-records-of-maximum-salary/3114414
 
 SELECT id, usrname, salary
